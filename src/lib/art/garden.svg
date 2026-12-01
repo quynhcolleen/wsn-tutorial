@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 390" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#f6ddc4"/><stop offset="1" stop-color="#fcf0d9"/></linearGradient>
+    <linearGradient id="ground" x2="0.2" y2="1"><stop stop-color="#dcdcb4"/><stop offset="1" stop-color="#e8d2a6"/></linearGradient>
+    <pattern id="soil" width="17" height="13" patternUnits="userSpaceOnUse"><path d="m2 9 4-1m7-5 2-.5" stroke="#886249" stroke-width="1" opacity=".55"/></pattern>
+    <pattern id="shade" width="5" height="5" patternUnits="userSpaceOnUse"><path d="m0 5 5-5" stroke="#756754" opacity=".18"/></pattern>
+    <g id="oak" stroke="#575d4f" stroke-linejoin="round">
+      <path d="M-5 0q4-22 1-53l7-1q-2 31 4 54z" fill="#93785b"/>
+      <path d="m0-31-14-17m15 10 15-18" fill="none" stroke-width="3"/>
+      <path d="M-25-46q-16-3-11-16-7-9 3-18-2-13 13-16 3-11 16-9 14-6 21 5 14-2 17 12 14 4 10 15 8 14-5 22-2 13-17 11-12 10-23 1-15 6-24-7Z" fill="#8d9d82"/>
+      <path d="M-33-63q5 12 16 9 8 10 18 4 13 7 23-2 13 0 18-13-1 17-15 20-10 11-24 6-14 7-23-2-15 2-20-12z" fill="#708670" stroke="none"/>
+      <g fill="none" stroke="#607963" opacity=".75"><path d="m-24-76 3-3 4 1m16-13 4-3 5 1m9 20 4-2 3 2m-22 11 4-2 4 1"/></g>
+    </g>
+    <g id="crop" stroke="#626e50" stroke-width="1.1" stroke-linejoin="round"><path d="M0 0q-2-11-9-15 1 12 9 15" fill="#859473"/><path d="M0 0q0-15 7-20 1 13-7 20" fill="#a1ad82"/><path d="M0 0q8-10 15-9-5 9-15 9" fill="#768665"/><path d="M0 0v3" fill="none"/></g>
+    <g id="row"><use href="#crop"/><use href="#crop" x="30" y="2"/><use href="#crop" x="60" y="4"/><use href="#crop" x="90" y="6"/><use href="#crop" x="120" y="8"/><use href="#crop" x="150" y="10"/></g>
+    <g id="grass" fill="none" stroke="#8e906b" stroke-linecap="round"><path d="m-4 0-3-4m6 3 2-7m1 6 4-3"/></g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h820v390H0z"/>
+  <circle cx="619" cy="52" r="27" fill="#f1bd78"/>
+  <g fill="#fff4df" opacity=".86"><path d="M65 54q2-6 13-6 6-12 18-8 10-6 19 6 13-2 16 8z"/><path d="M340 35q7-7 15-5 7-10 17-5 9-3 14 5 11 0 14 5z"/><path d="M711 77q5-6 14-6 6-9 15-5 10-3 15 6 10-1 14 5z"/></g>
+  <path d="M-8 130Q64 87 126 98T265 89Q323 68 378 88T490 91Q545 79 587 90T735 90q51-15 96 0v84H-8z" fill="#c5bac2"/>
+  <path d="M-6 133q78-17 137 0t121-11q86-37 163-8t131 4q55-21 115-12t165-7v74H-6z" fill="#adb8a1"/>
+  <path d="M0 140q98-17 198 0t205-3q104-13 223-8t194-7v268H0z" fill="url(#ground)"/>
+  <path d="M0 149q90-18 195-5m92 3q133-18 210-15m58 0q82 0 138-1" fill="none" stroke="#9caa87" opacity=".7"/>
+  <g opacity=".82"><use href="#oak" transform="translate(36 161) scale(.72)"/><use href="#oak" transform="translate(78 155) scale(.44)"/><use href="#oak" transform="translate(782 142) scale(.64)"/><use href="#oak" transform="translate(812 146) scale(.86)"/></g>
+  <g stroke="#a19071" stroke-width="1.5" fill="#e1d2ab" stroke-linejoin="round">
+    <path d="m-5 159 183 10v4l-183-10zm0 9 183 10v3l-183-10z"/>
+    <path d="m13 177 0-25 2-3 3 3v25zm35 2v-25l2-3 3 3v25zm35 2v-25l2-3 3 3v25zm35 2v-25l2-3 3 3v25zm35 2v-24l2-3 3 3v24z"/>
+  </g>
+  <path d="M820 192q-99-13-149 13c-55 28-4 42-65 65-33 13-129 18-177 43-36 19-50 46-45 77h132c-29-34-1-57 44-76 54-23 107-32 132-66 22-30 49-46 128-43z" fill="#e9d4ac"/>
+  <path d="M820 206q-91-1-128 42c-27 35-80 45-132 67-44 19-72 42-44 75M384 390q-7-49 43-76" fill="none" stroke="#af9b78" stroke-dasharray="15 6 3 12" opacity=".66"/>
+  <g stroke-linejoin="round"><path d="m-28 275 210 12 109 80-266-19z" fill="#ad876b" stroke="#95785b"/><path d="m-28 275 210 12 109 80-266-19z" fill="url(#soil)"/>
+    <path d="m-17 294 227 16m-207 7 233 15m-210 8 239 18" fill="none" stroke="#d7b18a" stroke-width="4"/>
+    <g transform="translate(-12 287)"><use href="#row"/><use href="#row" x="24" y="23"/><use href="#row" x="54" y="47"/></g></g>
+  <path d="m634 315 200-38v9l-198 38zm3 11 197-37v36l-166 34z" fill="#b79b7d"/>
+  <path d="m643 328 182-34m-174 41 174-33m-166 41 167-31" stroke="#dcc1a0" stroke-width="3"/>
+  <g transform="translate(665 321) rotate(-14) scale(.8)"><use href="#row"/><use href="#row" x="18" y="20"/></g>
+  <g opacity=".8"><use href="#grass" x="139" y="236"/><use href="#grass" x="255" y="217"/><use href="#grass" x="66" y="252"/><use href="#grass" x="336" y="284"/><use href="#grass" x="295" y="347"/><use href="#grass" x="598" y="356"/><use href="#grass" x="761" y="250"/><use href="#grass" x="350" y="197"/><use href="#grass" x="558" y="239"/><use href="#grass" x="782" y="377"/></g>
+  <g fill="none" stroke="#a29472" opacity=".6" stroke-linecap="round"><path d="m169 198 14 1m-10 3 6 0m91 48 19 2m-13 2 8 1m238-49 17-1m185 53 13-1m-418 49 18 2m276 56 14-4m-402-72 11 1"/></g>
+</svg>

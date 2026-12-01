@@ -1,0 +1,5 @@
+@theme {
+  --font-sans: Arial, sans-serif;
+  --font-mono: var(--font-sans);
+  --font-serif: var(--font-sans);
+}
